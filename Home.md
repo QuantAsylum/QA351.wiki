@@ -17,5 +17,24 @@ The two measurement channels are shown, stacked atop each other. The buttons for
 
 In the channel settings dialog, you can edit the Y axis (dislay in PPM, mV or uV), the depth of the history (in samples) and also customize the channel name and math. This allows you to use an external sense resistor, for example, to display current.
 
+##Logging##
+Logging is enabled in the File menu. When logging is toggled, you will be asked to specify the log file and also the logging interval (5 seconds or more). Inside the log, you will see output similar to the following:
+
+`#QA351 Data Log
+#Logging file Created on 11/14/2019 11:07 AM
+#Logging Interval: 5 seconds
+#Main Calibrated: True
+#Aux Calibrated: True
+#System Time, time since start (seconds), Main Value (volts), Aux Value (volts), QA351 temperature (C)
+11/17/2019 11:07:14 AM, 0.00, 2.499995, 0.000, 23
+11/17/2019 11:07:19 AM, 5.02, 2.499997, 0.000, 23
+11/17/2019 11:07:24 AM, 10.04, 2.499997, 0.000, 24
+11/17/2019 11:07:29 AM, 15.06, 2.499997, 0.000, 23
+11/17/2019 11:07:34 AM, 20.08, 2.499997, 0.000, 23`
+
+The output above shows that every 5 seconds (or whatever your specified logging interval is), there will be a time stamp, a delta time (from logging start), and the readings of the main channel, aux channel, and the QA351 temperature.
+
+The QA351 temperature should be considered somewhat course: There is 2-4 degrees of offset error. But the temperature is monotonic with no missing codes.
+
 
 
